@@ -1,36 +1,22 @@
-# Project 1: Personal Profile Card
+# Project 5: Simple Counter
 
-## Learning Objectives
+A simple counter application that demonstrates basic JavaScript functions and DOM manipulation.
 
-### HTML Concepts:
-1. **Semantic HTML**: Use `<header>`, `<section>`, and `<footer>` tags
-2. **Images**: Add profile image using `<img>` with proper alt attribute
-3. **Links**: Create social media links using `<a>` tags
+## Concepts Covered:
+- JavaScript Functions
+- DOM Manipulation (getting elements, updating content)
+- Event Listeners
+- Variables and State Management
 
-### CSS Concepts:
-1. **Box Model**: Apply margin, padding, and border
-2. **Colors and Backgrounds**: Use colors, gradients, and background properties
-3. **Typography**: Style fonts, sizes, weights, and text alignment
-4. **Flexbox**: Use flexbox for centering and layout
+## Features:
+- Increase counter
+- Decrease counter
+- Reset counter
+- Color changes based on count value (green for positive, red for negative)
 
-## Instructions
+## How to Use:
+1. Open `index.html` in a web browser
+2. Click the buttons to increase, decrease, or reset the counter
+3. Watch the number and color change!
 
-1. Create a profile card structure in `index.html`:
-   - Add a header section with profile image
-   - Add a section with name and bio
-   - Add a footer with social media links
-
-2. Style the card in `styles.css`:
-   - Center the card on the page
-   - Add padding and border to the card
-   - Style the image (make it circular)
-   - Style typography for name and bio
-   - Use flexbox to arrange social links
-
-## Expected Result
-A centered, styled profile card with:
-- Circular profile image
-- Name and short bio
-- Social media links at the bottom
-- Nice colors and spacing
 
